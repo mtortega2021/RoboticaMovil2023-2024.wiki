@@ -1,7 +1,6 @@
 # Basic Vacuum Cleaner
-## Introducción
 ![Screenshot from 2023-09-28 22-47-43](https://github.com/mtortega2021/RoboticaMovil2023-2024/assets/92941225/0e941bc3-9ec5-41f8-878e-c8cf50b8ea32)
-
+## Introducción
 El objetivo de esta practica es hacer que una aspiradora tenga un comportamiento autónomo.Para ello no haremos uso de ningun mecanismo de localizacion, unicamente tendremos acceso a la informacion de los sensores. Ademas aplicaremos un algortimo diseñado para cubrir la mayor parte de la superficie en un tiempo razonable.
  
 ## Hardware
