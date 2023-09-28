@@ -40,3 +40,4 @@ La aspiradora comenzara intentando hacer una espiral ,cuando detecte un obstacul
 
 ## Implementacion Final
 A continuación muestro un video del funcionamiento del algoritmo y del comportamiento del robot durante 3 minutos. La media es que en 3 min el robot consiga entre 20-30 puntos en 3 min. 
+https://youtu.be/bQ36Y21JlPY
