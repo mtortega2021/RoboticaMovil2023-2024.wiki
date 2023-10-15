@@ -48,7 +48,7 @@ Finalmente apliqué un PD angular con los siguientes valores:
 Y un P para la lineal para frenar en las curvas y acelerar en las rectas:
 - Kp_lineal = 0.0134
 
-https://youtu.be/bQ36Y21JlPY
+https://youtu.be/xV_8UA35o2g
 
 ## Dificultades
 ### Ajustar el PID 
