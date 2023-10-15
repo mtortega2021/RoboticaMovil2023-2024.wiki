@@ -1,4 +1,5 @@
 # Follow Line
+![Screenshot from 2023-10-16 00-09-03](https://github.com/mtortega2021/RoboticaMovil2023-2024/assets/92941225/e1b1f2a9-cd3b-4a41-96c3-9f9c265744ec)
 
 ## Introducción
 El objetivo de esta practica es aprender a hacer y ajustar un PID para que un formula 1 siga una linea para realizar un recorrido por una pista de carreras. Además, este debe de realizarlo lo mas rapido posible.
