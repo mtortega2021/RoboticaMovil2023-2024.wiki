@@ -16,8 +16,9 @@ En esta practica realizamos la deteccion de obstaculos con el uso del lidar, que
 La fuerza resutante la realizamos sumando la fuerza atractiva de la repulsiva pero estas tienen que tener unos pesos para saber a cual le damos mas importancia en las distintas situaciones.
 En un principio diseñe unos pesos iguales para las coordenadas x e y de cada fuerza, un peso para la repulsiva y otro para la atractiva; pero no llegaba a conseguir que fuera rapido en curvas y que reaccionara correctamente a los obstaculos.
 Por lo tanto llegue a la conclusión de que era mas óptimo usar distintos pesos para cada componente de cada una de las fuerzas. Despues de varios dias ajustando dichos pesos, encontre unos que realizamos el trabajo mas o menos correctamente
--Pesos Fuerza Atractiva => x: 
 
+- Pesos Fuerza Atractiva => x: 0.9 y: 0.3
+- Pesos Feurza Repulsiva => x: 1.3 y: 2.6
 
 ## Software
 
