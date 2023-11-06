@@ -73,5 +73,6 @@ EL coche cuando esta en recta detecta las paredes como obstaculos, dicha fuerza 
 Es lógico que no queremos que el coche vaya marcha atras, y no deberia hacerlo. POr lo tanto es verdad que en alguna ocasion la fuerza repulsiva actua significantemente en la velocidad linear y es posible que mande al coche ir para atras, por lo tanto, para solucionar esto si la fuerza resultante va a enviar una velocidad negativa a los motores nosotros lo ponemos a 0 para evitar que realice esa acción.
 
 ## Funcionamiento
-https://youtu.be/xV_8UA35o2g
+https://youtu.be/gg_qPk180bw
+
 
