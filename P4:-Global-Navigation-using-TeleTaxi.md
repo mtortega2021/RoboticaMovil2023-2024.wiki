@@ -2,6 +2,7 @@
 El propósito de esta práctica es implementar la lógica del algoritmo de planificación de trayectorias conocido como Gradient Path Planning (GPP). Este algoritmo, utilizado en el ámbito de la robótica y sistemas autónomos, tiene como objetivo encontrar rutas eficientes desde un punto de inicio hasta un destino, teniendo en cuenta las variaciones de pendiente en el espacio de configuración. En otras palabras, aprovecha la información sobre la inclinación del terreno (gradiente) para guiar la generación de la trayectoria.
 # Gradient Path Planning (GPP)
 El Gradient Path Planning (GPP) es un algoritmo de planificación de trayectorias ampliamente empleado en robótica y sistemas autónomos. Su finalidad es descubrir una ruta eficiente desde un punto de inicio hasta un destino, considerando las variaciones de pendiente en el espacio de configuración. Este enfoque utiliza información sobre la inclinación del terreno (gradiente) para orientar la planificación de la trayectoria.
+
 ![image](https://github.com/mtortega2021/RoboticaMovil2023-2024/assets/92941225/d9db6c49-f431-4cf1-a99f-e7569c73e235)
 
 # Software
